@@ -1,16 +1,27 @@
-# Happython-Plane
-# Carré d’as Python Project
-By Prisca, Jade, Juliana, Amaël
+# ✈️ Happython Plane
 
-pygame : pip install pygame 
+**Happython Plane** est un jeu d'arcade 2D développé en Python 3 avec la bibliothèque **Pygame**. Inspiré des mécaniques classiques de type *Flappy Bird*, le jeu intègre une progression par niveaux, un habillage sonore dynamique et des fenêtres pop-up éducatives (Trivia) sur l'histoire et les secrets du langage Python.
 
-# Installation Android 12+ : 
-adb install app-debug.apk 
-Setup finish 
+Projet réalisé par **Amael, Prisca, Jade et Juliana**.
 
-# Setup PlayStation 5 controller “Dualshock 5”
-Pair your android devices : 
-go to bluetooth settings, and “add a devices”
-on the controller push play button with “share” button in same time 
-then it shows it on the android devices, and connects it. 
-Setup finish 
+---
+
+## 🚀 Fonctionnalités
+
+* **6 Niveaux Progressifs :** La vitesse des obstacles augmente au fil de votre score, accompagnée d'un changement dynamique des décors d'arrière-plan.
+* **Pop-ups "Trivia" :** Découvrez des anecdotes insolites sur Python à chaque changement de niveau.
+* **Système Physique Fluide :** Gestion de la gravité, de l'inclinaison (pitch) de l'avion et de l'accélération à 60 FPS.
+* **Tolérance aux Pannes (Robustesse) :** Grâce à une architecture orientée objet flexible, le jeu se lance et fonctionne (avec des graphismes et sons de secours) même si les ressources visuelles ou audio sont manquantes.
+
+---
+
+## 🛠️ Dépendances & Installation
+
+### Prérequis
+Le projet nécessite **Python 3.x** installé sur votre machine.
+
+### Installation de la bibliothèque externe
+Le script s'appuie sur la bibliothèque **Pygame** pour la gestion du moteur de jeu. Vous pouvez l'installer via `pip` :
+
+```bash
+pip install pygame
